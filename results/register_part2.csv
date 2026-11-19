@@ -1,0 +1,8 @@
+id,best epoch,best val loss,val acc,file
+E2.1_baseline,16,0.362,0.872,results/E2.1_baseline.csv
+E2.2_small - (one layer of 32 ),28,0.397,0.862,results/E2.2_small - (one layer of 32 ).csv
+E2.2_large - (two layers of 1024),16,0.363,0.879,results/E2.2_large - (two layers of 1024).csv
+E2.2_small_100ep (small with 100 epoch),41,0.387,0.866,results/E2.2_small_100ep (small with 100 epoch).csv
+E2.3_lr1e-4(baseline model with low LR(0.0001)),30,0.408,0.858,results/E2.3_lr1e-4(baseline model with low LR(0.0001)).csv
+E2.3_lr1e-4_150ep(baseline model with low LR and 150 epoch),69,0.378,0.868,results/E2.3_lr1e-4_150ep(baseline model with low LR and 150 epoch).csv
+E2.3_lr1e-2(baseline model with high LR(0.01)),8,0.397,0.862,results/E2.3_lr1e-2(baseline model with high LR(0.01)).csv
